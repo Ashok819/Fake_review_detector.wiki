@@ -16,7 +16,7 @@ Genuine reviews based on text input.
 ✅ Confidence score for each prediction
 
 📂 Try the App Here: [https://81d5ab36a4aab46441.gradio.live]
-📄 Full Code Available: [Your GitHub Repo Link]”
+📄 Full Code Available: [https://github.com/Ashok819/Fake_review_detector]”
 
 	•	Short Description: “Fake Review Detection using ML & NLP.”
 	•	Tags: #MachineLearning #NLP #Python #AI #FakeReviewDetection
